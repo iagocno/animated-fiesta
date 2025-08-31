@@ -1,0 +1,63 @@
+
+Porque meu roblox no navegador está assim? Sem barra de pesquisa, sem meu nome no canto, faltando vários botões, como posso arrumar isso? Na guia anonima fica normal quando logo em conta ou uso outro navegador.
+
+O problema que você está enfrentando no Roblox Web parece estar relacionado ao **cache corrompido**, **cookies**, ou **extensões do navegador**. O fato de funcionar normalmente na guia anônima ou em outro navegador confirma que o problema está **localizado nas configurações ou dados do navegador principal que você está usando**.
+
+Aqui estão os passos para tentar resolver isso:
+
+---
+
+### ✅ **1. Limpar cache e cookies do navegador**
+
+Como o modo anônimo funciona, o cache pode estar corrompido.
+
+#### Como limpar:
+
+* **Chrome**:
+  Vá em `Configurações` → `Privacidade e segurança` → `Limpar dados de navegação`
+  Marque "Cookies e outros dados do site" e "Imagens e arquivos armazenados em cache"
+  Clique em **"Limpar dados"**
+
+* Depois disso, **reinicie o navegador** e tente acessar o Roblox novamente.
+
+---
+
+### ✅ **2. Desative extensões temporariamente**
+
+Algumas extensões, como bloqueadores de anúncios (AdBlock, uBlock), antivírus ou temas personalizados podem interferir no carregamento do site.
+
+**Passo a passo:**
+
+* Vá para `chrome://extensions/` (ou equivalente no seu navegador)
+* Desative todas as extensões
+* Atualize a página do Roblox
+
+Se resolver, ative uma por uma até encontrar qual está causando o problema.
+
+---
+
+### ✅ **3. Atualize seu navegador**
+
+Certifique-se de estar usando a versão mais recente. Navegadores desatualizados podem causar esse tipo de erro.
+
+---
+
+### ✅ **4. Redefinir configurações do site**
+
+1. Acesse o site do Roblox.
+2. Clique no cadeado na barra de endereços.
+3. Clique em **"Configurações do site"**.
+4. Clique em **"Redefinir permissões"** ou **"Limpar dados"**.
+
+---
+
+### ✅ **5. Tente forçar o recarregamento completo**
+
+Às vezes, só um reload forçado já resolve:
+
+* Pressione **Ctrl + F5** (Windows) ou **Cmd + Shift + R** (Mac)
+
+---
+
+Se ainda assim não funcionar, me avise qual navegador você está usando (ex: Chrome, Edge, Firefox) que posso te passar instruções mais específicas.
+
